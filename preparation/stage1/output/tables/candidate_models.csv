@@ -1,0 +1,4 @@
+﻿model_id,model_name,status,reason
+M1,等效净增长 Logistic,不作为主模型,alpha 与 beta 仅以差值出现，结构不可辨识
+M2,空余容量促进与存量抑制,不作为主模型,beta>0 时 K 不再是平衡点
+M3,状态依赖促进与常数抑制,进入阶段2,量纲一致、保持 K、可形成阈值且无额外参数

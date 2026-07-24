@@ -1,0 +1,165 @@
+{
+  "effective_dynamic_observations": 8,
+  "fixed_parameters": {
+    "x0": 6314.0,
+    "K": 8011.0,
+    "gamma": 0.022
+  },
+  "m1_effective_rate": 0.00962180098036411,
+  "m3_estimates": {
+    "alpha": 0.04567180551755531,
+    "beta": 0.051526142980401056,
+    "mu": 0.01614566253715425,
+    "rho": 0.64648512678247,
+    "xc_tons_per_day": 5178.992350654367,
+    "local_recovery_time_days": 61.93613905275235
+  },
+  "direct_fit_multistart": {
+    "runs": 25,
+    "successful_runs": 25,
+    "alpha_solution_range": [
+      0.045671781961353276,
+      0.04567192556086314
+    ],
+    "beta_solution_range": [
+      0.05152612280826715,
+      0.05152624435900808
+    ],
+    "sse_range": [
+      4883.4617433289295,
+      4883.461743532775
+    ]
+  },
+  "cross_parameterization": {
+    "scope": "local stable-branch numerical cross-check performed after unrestricted alpha-beta multistart fitting",
+    "direct_mu": 0.016145662814043834,
+    "direct_rho": 0.6464851221316765,
+    "alpha_from_mu_rho": 0.04567180569995059,
+    "beta_from_mu_rho": 0.05152614288590676,
+    "max_absolute_difference": 1.8239528637442604e-10
+  },
+  "validation": {
+    "delete_one_role": "single-observation sensitivity diagnostic; not a time-forecast test",
+    "delete_one_rmse": {
+      "M0": 408.75597451216044,
+      "M1": 76.3589318580646,
+      "M3": 31.953913214013394
+    },
+    "rolling_origin_role": "fit only past observations and predict the next time point",
+    "rolling_origin_minimum_training_points": 3,
+    "rolling_origin_forecasts": 5,
+    "rolling_origin_rmse": {
+      "M0": 293.75334304717165,
+      "M1": 83.51988372787494,
+      "M3": 49.86773310941128
+    }
+  },
+  "inference_scope": {
+    "effective_sample_size": 8,
+    "aicc": "small-sample-corrected but still approximate; used only as auxiliary model-ranking evidence",
+    "profile_intervals": "small-sample approximate uncertainty intervals",
+    "wild_bootstrap_intervals": "small-sample approximate uncertainty intervals",
+    "parameter_interpretation": "alpha and beta are average external-effect strengths, not separately identified causal effects",
+    "suppression_term": "reduces unrealized growth and does not directly subtract the current recycling stock"
+  },
+  "identifiability": {
+    "alpha_beta_correlation": 0.9997132166614392,
+    "mu_rho_correlation": 0.973045552188038,
+    "jtj_condition_number": 7166.279612136945,
+    "jacobian_singular_values": [
+      251288.5954854542,
+      2968.4237952204535
+    ]
+  },
+  "uncertainty": {
+    "alpha": {
+      "linear_t_95": [
+        0.027727852569776147,
+        0.06361575846533446
+      ],
+      "profile_95": [
+        0.027744937103032146,
+        0.06419372899904327
+      ],
+      "bootstrap_95": [
+        0.031068183756139057,
+        0.05918066858578015
+      ]
+    },
+    "beta": {
+      "linear_t_95": [
+        0.03632292345254531,
+        0.06672936250825681
+      ],
+      "profile_95": [
+        0.036277723727111,
+        0.0671362244856236
+      ],
+      "bootstrap_95": [
+        0.03904347386595179,
+        0.06306283048133027
+      ]
+    },
+    "mu": {
+      "bootstrap_95": [
+        0.014024709890187266,
+        0.018208450872916296
+      ]
+    },
+    "rho": {
+      "bootstrap_95": [
+        0.5484739325310394,
+        0.6938359217394158
+      ]
+    },
+    "xc_tons_per_day": {
+      "bootstrap_95": [
+        4393.824673506157,
+        5558.31956905446
+      ]
+    },
+    "local_recovery_time_days": {
+      "bootstrap_95": [
+        54.9195539466471,
+        71.30272307182558
+      ]
+    }
+  },
+  "profile": {
+    "residual_degrees_of_freedom": 6,
+    "sse_threshold_95": 9756.6499913265
+  },
+  "bootstrap": {
+    "method": "HC2 leverage-adjusted Rademacher wild bootstrap",
+    "requested_replicates": 600,
+    "successful_replicates": 600,
+    "random_seed": 20260723
+  },
+  "residual_diagnostics": {
+    "max_absolute_residual": 44.25897078022081,
+    "mean_residual": 5.335689133716073,
+    "residuals": [
+      44.25897078022081,
+      -4.27820561338558,
+      -28.956923778338933,
+      16.080152793736488,
+      -13.664623210890568,
+      -2.4330585943562255,
+      39.44891923822979,
+      -7.769718545487194
+    ]
+  },
+  "model_freeze": {
+    "status": "conditional",
+    "frozen": [
+      "M3 dynamical equation structure",
+      "joint fitted trajectory",
+      "derived mu and threshold framework"
+    ],
+    "not_frozen": [
+      "independent causal effects of alpha and beta",
+      "empirical validation of collapse below xc",
+      "time-varying alpha(t) and beta(t)"
+    ]
+  }
+}

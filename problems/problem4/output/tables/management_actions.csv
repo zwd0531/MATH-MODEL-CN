@@ -1,0 +1,5 @@
+﻿parameter,preferred_direction,management_levers,monitoring_indicators,caution
+beta,decrease,缩短满溢和清运延迟；提高设备在线率；建立故障闭环,满溢时长、平均清运延迟、设备故障率,与alpha高度相关，当前数据不能单独识别因果收益
+alpha,increase,优化站点覆盖；改善适老化设计；积分激励与社区宣传,站点覆盖率、活跃参与率、单点投递频次,应结合成本和外部运营指标评估真实可控性
+gamma,increase,持续分类教育；制度化运营；稳定例行政策推动,居民留存率、基础参与率、长期自然增长趋势,短期内通常难以快速改变
+K,increase_conditionally,按需求扩充箱体、站点、中转和清运能力,容量利用率、峰值处理能力、中转负荷,扩容会同步提高绝对阈值，必须配合改善alpha和beta

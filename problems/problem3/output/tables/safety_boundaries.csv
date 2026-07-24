@@ -1,0 +1,7 @@
+﻿boundary,value,unit
+global_robust_beta_limit,0.022,day^-1
+high_state_beta_limit,0.0676718055175553,day^-1
+current_state_beta_limit,0.05799697666182052,day^-1
+critical_threshold,5178.992350654367,tons/day
+current_quantity_margin,1135.0076493456327,tons/day
+current_critical_shock_fraction,0.17976047661476602,dimensionless

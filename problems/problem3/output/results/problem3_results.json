@@ -1,0 +1,116 @@
+{
+  "source": "problems/problem2/output/results/problem2_results.json",
+  "frozen_parameters": {
+    "x0": 6314.0,
+    "K": 8011.0,
+    "gamma": 0.022,
+    "alpha": 0.04567180551755531,
+    "beta": 0.051526142980401056
+  },
+  "constant_model": {
+    "regime": "bistable",
+    "equilibria": [
+      {
+        "equilibrium": "x=0",
+        "value_tons_per_day": 0.0,
+        "derivative": -0.029526142980401057,
+        "stability": "stable",
+        "physical": true
+      },
+      {
+        "equilibrium": "x=xc",
+        "value_tons_per_day": 5178.992350654367,
+        "derivative": 0.010437930692319143,
+        "stability": "unstable",
+        "physical": true
+      },
+      {
+        "equilibrium": "x=K",
+        "value_tons_per_day": 8011.0,
+        "derivative": -0.01614566253715425,
+        "stability": "stable",
+        "physical": true
+      }
+    ]
+  },
+  "safety_boundaries": {
+    "global_beta_limit": 0.022,
+    "high_state_beta_limit": 0.0676718055175553,
+    "current_state_beta_limit": 0.05799697666182052,
+    "critical_threshold_tons_per_day": 5178.992350654367,
+    "current_net_margin": 0.006470833681419465,
+    "current_quantity_margin_tons_per_day": 1135.0076493456327,
+    "current_critical_shock_fraction": 0.17976047661476602,
+    "minimum_alpha_for_high_state_at_fitted_beta": 0.029526142980401057,
+    "minimum_alpha_for_current_state_at_fitted_beta": 0.037461819989862664
+  },
+  "bootstrap_joint_safety": {
+    "method": "derived from problem2 joint wild-bootstrap samples; small-sample approximate",
+    "replicates": 600,
+    "net_margin_95": [
+      0.005605964563692334,
+      0.007498148143545498
+    ],
+    "quantity_margin_95": [
+      755.6804309455347,
+      1920.1753264938525
+    ],
+    "critical_shock_fraction_95": [
+      0.1196833118380638,
+      0.3041139256404581
+    ],
+    "fraction_with_positive_current_margin": 1.0,
+    "fraction_with_x0_above_threshold": 1.0
+  },
+  "hybrid_model": {
+    "continuous_equation": "dx/dt=x*(1-x/K)*(gamma+alpha(t)*x/K-beta(t))",
+    "shock_rule": "x(tau+)=（1-kappa）*x(tau-)",
+    "frozen_threshold": "xc(t)=K*(beta(t)-gamma)/alpha(t)",
+    "critical_shock_fraction": "kappa_c(t)=1-xc(t)/x(tau-)",
+    "scenario_parameters_not_fitted": {
+      "stress_center_day": 90.0,
+      "stress_width_days": 30.0,
+      "maximum_alpha_reduction_fraction": 0.05,
+      "maximum_beta_increment_per_day": 0.002,
+      "shock_day": 90.0
+    },
+    "scenario_summary": [
+      {
+        "scenario": "temporary_stress_only",
+        "shock_fraction": 0.0,
+        "pre_shock_tons_per_day": 7004.58453288312,
+        "post_shock_tons_per_day": 7004.58453288312,
+        "threshold_at_shock_tons_per_day": 5820.841673464239,
+        "critical_shock_fraction_at_shock": 0.1689954420368237,
+        "post_shock_above_threshold": true,
+        "day365_tons_per_day": 7984.272842284038
+      },
+      {
+        "scenario": "temporary_stress_plus_10pct_shock",
+        "shock_fraction": 0.1,
+        "pre_shock_tons_per_day": 7004.58453288312,
+        "post_shock_tons_per_day": 6304.126079594808,
+        "threshold_at_shock_tons_per_day": 5820.841673464239,
+        "critical_shock_fraction_at_shock": 0.1689954420368237,
+        "post_shock_above_threshold": true,
+        "day365_tons_per_day": 7913.318395569173
+      },
+      {
+        "scenario": "temporary_stress_plus_30pct_shock",
+        "shock_fraction": 0.3,
+        "pre_shock_tons_per_day": 7004.58453288312,
+        "post_shock_tons_per_day": 4903.209173018184,
+        "threshold_at_shock_tons_per_day": 5820.841673464239,
+        "critical_shock_fraction_at_shock": 0.1689954420368237,
+        "post_shock_above_threshold": false,
+        "day365_tons_per_day": 235.24724098102783
+      }
+    ]
+  },
+  "cautions": [
+    "all observations lie above the fitted threshold",
+    "the threshold is a model-based extrapolation",
+    "bootstrap safety intervals are small-sample approximations",
+    "scenario stress and shock parameters are illustrative"
+  ]
+}

@@ -1,0 +1,5 @@
+﻿parameter,parameter_symbol,parameter_label,composite_score_max_abs_elasticity,dominant_metric,dominant_metric_label,sensitivity_grade,grade_label,minimum_quantity_margin_under_10pct,minimum_critical_shock_fraction_under_10pct,any_boundary_crossed_under_10pct
+beta,β,抑制系数 β,3.1913303564861195,recovery_rate_mu_per_day,恢复速率 $\mu$,A,高敏感,231.22045122986947,0.03662028052421119,False
+alpha,α,促进系数 α,2.8287352973255677,recovery_rate_mu_per_day,恢复速率 $\mu$,A,高敏感,559.564054828481,0.0886227517941845,False
+gamma,γ,固有增长率 γ,1.3625950591605518,recovery_rate_mu_per_day,恢复速率 $\mu$,B,中敏感,749.1196862953075,0.11864423286273479,False
+K,K,饱和总量 K,1.0,stable_equilibrium_K_tons_per_day,稳定平衡量 K,B,中敏感,617.1084142801956,0.09773652427624256,False

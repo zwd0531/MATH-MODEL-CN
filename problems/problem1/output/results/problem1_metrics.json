@@ -1,0 +1,43 @@
+{
+  "model": {
+    "equation": "dx/dt = gamma*x*(1-x/K)",
+    "analytic_solution": "x(t)=K/[1+((K-x0)/x0)*exp(-gamma*t)]",
+    "initial_value_x0_tons_per_day": 6314.0,
+    "capacity_K_tons_per_day": 8011.0,
+    "gamma_per_day": 0.022
+  },
+  "equilibria": {
+    "x_equals_0": "unstable",
+    "x_equals_K": "asymptotically stable"
+  },
+  "properties": {
+    "inflection_level_K_over_2": 4005.5,
+    "initial_fraction_x0_over_K": 0.7881662713768568,
+    "initial_growth_tons_per_day2": 29.425399575583572,
+    "time_to_95_percent_K_days": 74.1150716037605,
+    "time_to_99_percent_K_days": 149.1460202841306,
+    "limit_as_t_to_infinity": 8011.0
+  },
+  "metrics_all_9_points": {
+    "sse": 1336651.5735950875,
+    "rmse": 385.3788285707523,
+    "mae": 315.55899677467346,
+    "mape_percent": 4.419659178425924,
+    "r_squared": 0.5318993326141523
+  },
+  "metrics_dynamic_8_points": {
+    "sse": 1336651.5735950875,
+    "rmse": 408.75597451216044,
+    "mae": 355.00387137150756,
+    "mape_percent": 4.972116575729162,
+    "r_squared": 0.2631931258476883
+  },
+  "self_checks": {
+    "analytic_initial_condition_exact": true,
+    "analytic_numeric_max_abs_difference": 1.4788383850827813e-08,
+    "analytic_numeric_match": true,
+    "trajectory_monotone_increasing": true,
+    "trajectory_within_0_and_K": true,
+    "all_dynamic_residuals_positive": true
+  }
+}

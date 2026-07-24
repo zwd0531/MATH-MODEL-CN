@@ -1,0 +1,4 @@
+﻿equilibrium,value_tons_per_day,derivative,stability,physical
+x=0,0.0,-0.029526142980401057,stable,True
+x=xc,5178.992350654367,0.010437930692319143,unstable,True
+x=K,8011.0,-0.01614566253715425,stable,True

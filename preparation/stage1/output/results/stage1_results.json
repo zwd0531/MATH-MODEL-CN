@@ -1,0 +1,51 @@
+{
+  "fixed_parameters": {
+    "x0": 6314.0,
+    "K": 8011.0,
+    "gamma": 0.022
+  },
+  "data_audit": {
+    "row_count": 9,
+    "dynamic_observation_count": 8,
+    "time_min_days": 0.0,
+    "time_max_days": 365.0,
+    "min_recycling": 6314.0,
+    "max_recycling": 8002.0,
+    "missing_cells": 0,
+    "duplicate_times": 0,
+    "strictly_increasing_time": true,
+    "monotone_recycling": true,
+    "all_values_within_capacity": true
+  },
+  "baseline_metrics_all_9_points": {
+    "sse": 1336651.5735950875,
+    "rmse": 385.3788285707523,
+    "mae": 315.55899677467346,
+    "mape_percent": 4.419659178425924,
+    "r_squared": 0.5318993326141523
+  },
+  "baseline_metrics_dynamic_8_points": {
+    "sse": 1336651.5735950875,
+    "rmse": 408.75597451216044,
+    "mae": 355.00387137150756,
+    "mape_percent": 4.972116575729162,
+    "r_squared": 0.2631931258476883
+  },
+  "effective_logistic": {
+    "effective_rate_per_day": 0.00962180098036411,
+    "metrics_dynamic_8_points": {
+      "sse": 38183.56891558002,
+      "rmse": 69.08651181270844,
+      "mae": 60.65083038783996,
+      "mape_percent": 0.8407113249421927,
+      "r_squared": 0.9789519448355578
+    },
+    "identifiability": "only gamma + alpha - beta is identifiable"
+  },
+  "finite_difference_structure_screening": {
+    "alpha_slope_per_day": 0.04062883239665967,
+    "intercept_per_day": -0.02531417813166654,
+    "implied_beta_per_day": 0.04731417813166654,
+    "warning": "screening only; not a formal parameter estimate"
+  }
+}

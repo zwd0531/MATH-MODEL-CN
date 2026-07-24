@@ -1,0 +1,4 @@
+﻿scenario,shock_fraction,pre_shock_tons_per_day,post_shock_tons_per_day,threshold_at_shock_tons_per_day,critical_shock_fraction_at_shock,post_shock_above_threshold,day365_tons_per_day
+temporary_stress_only,0.0,7004.58453288312,7004.58453288312,5820.841673464239,0.1689954420368237,True,7984.272842284038
+temporary_stress_plus_10pct_shock,0.1,7004.58453288312,6304.126079594808,5820.841673464239,0.1689954420368237,True,7913.318395569173
+temporary_stress_plus_30pct_shock,0.3,7004.58453288312,4903.209173018184,5820.841673464239,0.1689954420368237,False,235.24724098102783

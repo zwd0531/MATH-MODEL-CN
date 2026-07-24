@@ -1,0 +1,29 @@
+﻿parameter,parameter_symbol,metric,metric_label,normalized_sensitivity,absolute_sensitivity,method
+gamma,γ,stable_equilibrium_K_tons_per_day,稳定平衡量 K,0.0,0.0,analytic
+alpha,α,stable_equilibrium_K_tons_per_day,稳定平衡量 K,0.0,0.0,analytic
+beta,β,stable_equilibrium_K_tons_per_day,稳定平衡量 K,0.0,0.0,analytic
+K,K,stable_equilibrium_K_tons_per_day,稳定平衡量 K,1.0,1.0,analytic
+gamma,γ,critical_threshold_tons_per_day,失稳阈值 $x_c$,-0.7451024000867035,0.7451024000867035,analytic
+alpha,α,critical_threshold_tons_per_day,失稳阈值 $x_c$,-1.0,1.0,analytic
+beta,β,critical_threshold_tons_per_day,失稳阈值 $x_c$,1.7451024000867035,1.7451024000867035,analytic
+K,K,critical_threshold_tons_per_day,失稳阈值 $x_c$,1.0,1.0,analytic
+gamma,γ,recovery_rate_mu_per_day,恢复速率 $\mu$,1.3625950591605518,1.3625950591605518,analytic
+alpha,α,recovery_rate_mu_per_day,恢复速率 $\mu$,2.8287352973255677,2.8287352973255677,analytic
+beta,β,recovery_rate_mu_per_day,恢复速率 $\mu$,-3.1913303564861195,3.1913303564861195,analytic
+K,K,recovery_rate_mu_per_day,恢复速率 $\mu$,0.0,0.0,analytic
+gamma,γ,recovery_time_days,恢复时间 $T_r$,-1.3625950591605518,1.3625950591605518,analytic
+alpha,α,recovery_time_days,恢复时间 $T_r$,-2.8287352973255677,2.8287352973255677,analytic
+beta,β,recovery_time_days,恢复时间 $T_r$,3.1913303564861195,3.1913303564861195,analytic
+K,K,recovery_time_days,恢复时间 $T_r$,0.0,0.0,analytic
+gamma,γ,current_net_margin_per_day,净增长裕度 M,3.3998710341097813,3.3998710341097813,analytic
+alpha,α,current_net_margin_per_day,净增长裕度 M,5.5629581030931545,5.5629581030931545,analytic
+beta,β,current_net_margin_per_day,净增长裕度 M,-7.962829137202936,7.962829137202936,analytic
+K,K,current_net_margin_per_day,净增长裕度 M,-5.5629581030931545,5.5629581030931545,analytic
+gamma,γ,current_quantity_margin_tons_per_day,数量裕度 D,3.3998710341097804,3.3998710341097804,analytic
+alpha,α,current_quantity_margin_tons_per_day,数量裕度 D,4.562958103093154,4.562958103093154,analytic
+beta,β,current_quantity_margin_tons_per_day,数量裕度 D,-7.962829137202935,7.962829137202935,analytic
+K,K,current_quantity_margin_tons_per_day,数量裕度 D,-4.562958103093154,4.562958103093154,analytic
+gamma,γ,forecast_day365_tons_per_day,第365天预测量,0.02162871940332038,0.02162871940332038,central_finite_difference
+alpha,α,forecast_day365_tons_per_day,第365天预测量,0.041291203210941985,0.041291203210941985,central_finite_difference
+beta,β,forecast_day365_tons_per_day,第365天预测量,-0.050656622306652424,0.050656622306652424,central_finite_difference
+K,K,forecast_day365_tons_per_day,第365天预测量,0.9754890378136782,0.9754890378136782,central_finite_difference
